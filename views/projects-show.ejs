@@ -1,0 +1,20 @@
+<%- include('partials/nav') %>
+
+    <% projectArr.forEach(item =>{ %>
+        <% if (item.id === proId) { %>
+            <h1><%= item.title %></h1>
+            <div class="project-image">
+                <img src="<%= item.image %>">
+            </div>
+            <ul>
+                <li><p>Description: <%= item.description %></p></li>
+                <li><p>Technologies:<%= item.technologies.join(', ') %></p></li>
+                <li><p>Features: <%= item.features.join(', ') %></p></li>
+                <li><p>Status: <%= item.status %></p></li>
+                <li><p>Reflection: <%= item.reflection %></p></li>
+            </ul>
+        <% } %>
+    <% }) %>
+
+</body>
+</html>
